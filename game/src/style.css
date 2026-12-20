@@ -1,0 +1,6 @@
+/* SKYWARD shell: one full-window canvas, no page chrome competing with the HUD. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0a1626; overflow: hidden; }
+#flight-deck { position: fixed; inset: 0; display: grid; place-items: center; background: radial-gradient(120% 90% at 50% 0%, #16324f 0%, #0a1626 62%); }
+#skyward-canvas { width: min(100vw, 160vh); height: auto; aspect-ratio: 1280 / 800; display: block; box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55); cursor: crosshair; }
+#controls-hint { position: fixed; left: 0; right: 0; bottom: 6px; margin: 0; text-align: center; color: rgba(210, 232, 255, 0.55); font: 12px/1.4 system-ui, sans-serif; letter-spacing: 0.04em; pointer-events: none; }
